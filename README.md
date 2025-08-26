@@ -1,7 +1,7 @@
----
-layout: default
-title: Robot Steering
----
+# [`iOS App Store Link`](https://apps.apple.com/us/app/robot-steering/id6749877170)
+<p float="left">
+  <img src="assets/images/appstore.png" width="100%" />
+</p>
 
 # Introduce iOS App - Robot Steering
 
